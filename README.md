@@ -6,13 +6,13 @@ Final Project of ITCS-3156 at UNC Charlotte for the fall 2026 semester by Nathan
 
 
 
-\# Predicting Airline Passenger Satisfaction
+## Predicting Airline Passenger Satisfaction
 
 ITCS 3156-091 Final Project, UNC Charlotte, Fall 2026. Compares Gaussian Naive Bayes and a Perceptron.
 
 
 
-\## Dataset
+## Dataset
 
 Airline Passenger Satisfaction (Kaggle): https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction
 
@@ -20,7 +20,7 @@ train.csv and test.csv are also included in this repo.
 
 
 
-\## How to run
+## How to run
 
 1\. Python 3.12 with: pip install numpy pandas matplotlib seaborn scikit-learn jupyterlab
 
